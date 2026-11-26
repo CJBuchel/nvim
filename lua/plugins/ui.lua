@@ -10,6 +10,18 @@ return {
     opts = {
       italic_comments = true,
       borderless_pickers = false,
+      -- Background nudged towards blue (stock: bg #16181a, bg_alt #1e2124)
+      colors = {
+        bg = "#141a24",
+        bg_alt = "#1b2230",
+      },
+      -- Warnings orange instead of yellow: an orange squiggle reads as "warning",
+      -- red stays for errors only
+      highlights = {
+        DiagnosticWarn = { fg = "#ffbd5e" },
+        DiagnosticVirtualTextWarn = { fg = "#ffbd5e" },
+        DiagnosticUnderlineWarn = { undercurl = true, sp = "#ffbd5e" },
+      },
     },
   },
   { "LazyVim/LazyVim", opts = { colorscheme = "cyberdream" } },
